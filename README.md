@@ -67,16 +67,7 @@ Prerrequisitos
 Pasos
 
 bash
-# 1. Clonar el repositorio
-git clone https://github.com/hyperframe-dev/HyperFrame.git
-cd HyperFrame
 
-# 2. Configurar el proyecto con CMake
-cmake -B build -DCMAKE_BUILD_TYPE=Release
-
-# 3. Compilar los binarios
-cmake --build build --config Release
-Usa el código con precaución.
 
 ⚠️ Limitaciones Conocidas
 
